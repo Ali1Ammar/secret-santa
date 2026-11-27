@@ -1,0 +1,32 @@
+{
+  "name": "secret-santa-app",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Private-link Secret Santa draw backed by Cloudflare Workers KV",
+  "keywords": [
+    "secret-santa",
+    "cloudflare-workers",
+    "workers-kv",
+    "gift-exchange"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ali1Ammar/secret-santa.git"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "check": "node --check src/index.js && node --check src/ui.js && node --check src/draw.js",
+    "test": "node test/draw.test.js",
+    "test:ui": "node test/ui.test.js"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.1",
+    "wrangler": "^4.162.0"
+  }
+}
